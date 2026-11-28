@@ -1,110 +1,306 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VocabFlix Privacy Policy</title>
-<style>
-  :root {
-    --bg: #f7f5fc; --surface: #ffffff; --text: #1d1530; --muted: #6b6280; --border: #e6e0f3; --accent: #6d28d9;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { color-scheme: dark; --bg: #110c1b; --surface: #1b1429; --text: #f1ecfa; --muted: #a79dbb; --border: #2f2542; --accent: #b197fc; }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; background: var(--bg); color: var(--text);
-    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
-    padding: 48px max(16px, env(safe-area-inset-left)) 64px max(16px, env(safe-area-inset-right));
-  }
-  main { max-width: 720px; margin: 0 auto; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 36px clamp(20px, 5vw, 48px); }
-  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; letter-spacing: -.01em; }
-  h1 span { color: var(--accent); }
-  .meta { color: var(--muted); margin: 0 0 28px; font-size: 14px; }
-  h2 { font-size: 19px; margin: 32px 0 8px; }
-  p, li { max-width: 65ch; }
-  ul { padding-left: 22px; }
-  li { margin: 4px 0; }
-  table { width: 100%; border-collapse: collapse; font-size: 14.5px; margin: 8px 0; }
-  .table-wrap { overflow-x: auto; }
-  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
-  th { color: var(--muted); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
-  code { font-size: 14px; background: var(--bg); padding: 1px 6px; border-radius: 6px; }
-  a { color: var(--accent); }
-  .summary { background: var(--bg); border-radius: 12px; padding: 14px 18px; margin: 0 0 8px; }
-  .summary ul { margin: 6px 0 0; }
-  footer { max-width: 720px; margin: 18px auto 0; color: var(--muted); font-size: 13px; text-align: center; }
-</style>
-</head>
-<body>
-<main>
-  <h1>Vocab<span>Flix</span> Privacy Policy</h1>
-  <p class="meta">Effective date: November 28, 2026 · Applies to the VocabFlix browser extension</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VocabFlix Privacy Policy</title>
+    <style>
+      :root {
+        --bg: #f7f5fc;
+        --surface: #ffffff;
+        --text: #1d1530;
+        --muted: #6b6280;
+        --border: #e6e0f3;
+        --accent: #6d28d9;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          --bg: #110c1b;
+          --surface: #1b1429;
+          --text: #f1ecfa;
+          --muted: #a79dbb;
+          --border: #2f2542;
+          --accent: #b197fc;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          16px/1.65 system-ui,
+          -apple-system,
+          "Segoe UI",
+          sans-serif;
+        padding: 48px max(16px, env(safe-area-inset-left)) 64px
+          max(16px, env(safe-area-inset-right));
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 36px clamp(20px, 5vw, 48px);
+      }
+      h1 {
+        font-size: 30px;
+        line-height: 1.2;
+        margin: 0 0 4px;
+        letter-spacing: -0.01em;
+      }
+      h1 span {
+        color: var(--accent);
+      }
+      .meta {
+        color: var(--muted);
+        margin: 0 0 28px;
+        font-size: 14px;
+      }
+      h2 {
+        font-size: 19px;
+        margin: 32px 0 8px;
+      }
+      p,
+      li {
+        max-width: 65ch;
+      }
+      ul {
+        padding-left: 22px;
+      }
+      li {
+        margin: 4px 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14.5px;
+        margin: 8px 0;
+      }
+      .table-wrap {
+        overflow-x: auto;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 9px 10px;
+        border-bottom: 1px solid var(--border);
+        vertical-align: top;
+      }
+      th {
+        color: var(--muted);
+        font-weight: 600;
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+      }
+      code {
+        font-size: 14px;
+        background: var(--bg);
+        padding: 1px 6px;
+        border-radius: 6px;
+      }
+      a {
+        color: var(--accent);
+      }
+      .summary {
+        background: var(--bg);
+        border-radius: 12px;
+        padding: 14px 18px;
+        margin: 0 0 8px;
+      }
+      .summary ul {
+        margin: 6px 0 0;
+      }
+      footer {
+        max-width: 720px;
+        margin: 18px auto 0;
+        color: var(--muted);
+        font-size: 13px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Vocab<span>Flix</span> Privacy Policy</h1>
+      <p class="meta">
+        Effective date: November 28, 2026 · Applies to the VocabFlix browser
+        extension
+      </p>
 
-  <div class="summary">
-    <strong>In short</strong>
-    <ul>
-      <li>Your vocabulary library is stored only in your browser, on your device.</li>
-      <li>VocabFlix has no accounts, no analytics, no ads and no tracking.</li>
-      <li>Subtitle text is processed on your device and never saved in full or uploaded.</li>
-      <li>To show meanings, pronunciation and show images, single words or show titles are looked up on free, open services.</li>
-      <li>We do not sell, share or transfer your data.</li>
-    </ul>
-  </div>
+      <div class="summary">
+        <strong>In short</strong>
+        <ul>
+          <li>
+            Your vocabulary library is stored only in your browser, on your
+            device.
+          </li>
+          <li>
+            VocabFlix has no accounts, no analytics, no ads and no tracking.
+          </li>
+          <li>
+            Subtitle text is processed on your device and never saved in full or
+            uploaded.
+          </li>
+          <li>
+            To show meanings, pronunciation and show images, single words or
+            show titles are looked up on free, open services.
+          </li>
+          <li>We do not sell, share or transfer your data.</li>
+        </ul>
+      </div>
 
-  <h2>1. What VocabFlix does</h2>
-  <p>VocabFlix helps you learn English vocabulary from shows you watch on Netflix in a desktop browser. While an episode plays on <code>www.netflix.com</code>, the extension reads the episode's English subtitle track (on-screen subtitles can stay off), picks out words, phrasal verbs and idioms, and saves them to a library you can review in the extension popup.</p>
+      <h2>1. What VocabFlix does</h2>
+      <p>
+        VocabFlix helps you learn English vocabulary from shows you watch on
+        Netflix in a desktop browser. While an episode plays on
+        <code>www.netflix.com</code>, the extension reads the episode's English
+        subtitle track (on-screen subtitles can stay off), picks out words,
+        phrasal verbs and idioms, and saves them to a library you can review in
+        the extension popup.
+      </p>
 
-  <h2>2. Information processed on your device</h2>
-  <ul>
-    <li><strong>Subtitle text</strong> of the episode you are watching. It is read and analyzed in your browser to find vocabulary. The full subtitle text is not stored and is never sent to us or anyone else.</li>
-    <li><strong>Show and episode details</strong> (for example the show title and "S1E3"), used to group your vocabulary by show.</li>
-  </ul>
+      <h2>2. Information processed on your device</h2>
+      <ul>
+        <li>
+          <strong>Subtitle text</strong> of the episode you are watching. It is
+          read and analyzed in your browser to find vocabulary. The full
+          subtitle text is not stored and is never sent to us or anyone else.
+        </li>
+        <li>
+          <strong>Show and episode details</strong> (for example the show title
+          and "S1E3"), used to group your vocabulary by show.
+        </li>
+      </ul>
 
-  <h2>3. Information stored on your device</h2>
-  <p>VocabFlix uses your browser's extension storage (<code>chrome.storage.local</code>). This data never leaves your device unless your browser itself syncs or backs it up.</p>
-  <ul>
-    <li>Your library: words, phrasal verbs and idioms, with their level, show and episode label.</li>
-    <li>Cached dictionary meanings, pronunciation links and show image links, so each item is looked up only once.</li>
-    <li>A short capture log (up to 150 entries) that helps you troubleshoot capture problems.</li>
-  </ul>
+      <h2>3. Information stored on your device</h2>
+      <p>
+        VocabFlix uses your browser's extension storage
+        (<code>chrome.storage.local</code>). This data never leaves your device
+        unless your browser itself syncs or backs it up.
+      </p>
+      <ul>
+        <li>
+          Your library: words, phrasal verbs and idioms, with their level, show
+          and episode label.
+        </li>
+        <li>
+          Cached dictionary meanings, pronunciation links and show image links,
+          so each item is looked up only once.
+        </li>
+        <li>
+          A short capture log (up to 150 entries) that helps you troubleshoot
+          capture problems.
+        </li>
+      </ul>
 
-  <h2>4. Information sent to third-party services</h2>
-  <p>VocabFlix contacts the following free, public services only to show meanings, pronunciation and show images. Requests contain a single word, a phrase or a show title. They never include your name, email, account details, viewing history or subtitle text.</p>
-  <div class="table-wrap">
-  <table>
-    <thead><tr><th>Service</th><th>What is sent</th><th>When</th></tr></thead>
-    <tbody>
-      <tr><td><a href="https://dictionaryapi.dev">dictionaryapi.dev</a></td><td>One word</td><td>When you open an item or tap the pronunciation button</td></tr>
-      <tr><td><a href="https://en.wiktionary.org">Wiktionary</a></td><td>One word or phrase</td><td>When you open an item</td></tr>
-      <tr><td><a href="https://www.wikipedia.org">Wikipedia</a>, <a href="https://www.wikidata.org">Wikidata</a>, <a href="https://commons.wikimedia.org">Wikimedia Commons</a></td><td>A show title, or the ID of a pronunciation recording</td><td>When the popup shows a show for the first time, or when a recording is looked up</td></tr>
-      <tr><td><a href="https://www.google.com">Google Search</a></td><td>The search text shown on the button</td><td>Only when you click a "Google" button, in a new tab</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p>Like any website, these services can see your IP address and browser details when your browser contacts them. Their own privacy policies apply to that information. VocabFlix does not run its own servers.</p>
+      <h2>4. Information sent to third-party services</h2>
+      <p>
+        VocabFlix contacts the following free, public services only to show
+        meanings, pronunciation and show images. Requests contain a single word,
+        a phrase or a show title. They never include your name, email, account
+        details, viewing history or subtitle text.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>What is sent</th>
+              <th>When</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://dictionaryapi.dev">dictionaryapi.dev</a></td>
+              <td>One word</td>
+              <td>When you open an item or tap the pronunciation button</td>
+            </tr>
+            <tr>
+              <td><a href="https://en.wiktionary.org">Wiktionary</a></td>
+              <td>One word or phrase</td>
+              <td>When you open an item</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://www.wikipedia.org">Wikipedia</a>,
+                <a href="https://www.wikidata.org">Wikidata</a>,
+                <a href="https://commons.wikimedia.org">Wikimedia Commons</a>
+              </td>
+              <td>A show title, or the ID of a pronunciation recording</td>
+              <td>
+                When the popup shows a show for the first time, or when a
+                recording is looked up
+              </td>
+            </tr>
+            <tr>
+              <td><a href="https://www.google.com">Google Search</a></td>
+              <td>The search text shown on the button</td>
+              <td>Only when you click a "Google" button, in a new tab</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Like any website, these services can see your IP address and browser
+        details when your browser contacts them. Their own privacy policies
+        apply to that information. VocabFlix does not run its own servers.
+      </p>
 
-  <h2>5. What we do not do</h2>
-  <ul>
-    <li>We do not collect personal information such as your name, email address or Netflix account details.</li>
-    <li>We do not collect your browsing history or read any website other than <code>www.netflix.com</code>.</li>
-    <li>We do not use analytics, advertising or tracking tools.</li>
-    <li>We do not sell, rent, share or transfer user data, and we do not use it for any purpose other than the extension's single purpose described above.</li>
-    <li>We do not use data to determine creditworthiness or for lending purposes.</li>
-  </ul>
+      <h2>5. What we do not do</h2>
+      <ul>
+        <li>
+          We do not collect personal information such as your name, email
+          address or Netflix account details.
+        </li>
+        <li>
+          We do not collect your browsing history or read any website other than
+          <code>www.netflix.com</code>.
+        </li>
+        <li>We do not use analytics, advertising or tracking tools.</li>
+        <li>
+          We do not sell, rent, share or transfer user data, and we do not use
+          it for any purpose other than the extension's single purpose described
+          above.
+        </li>
+        <li>
+          We do not use data to determine creditworthiness or for lending
+          purposes.
+        </li>
+      </ul>
 
-  <h2>6. Deleting your data</h2>
-  <p>Uninstalling VocabFlix deletes everything it stored. You can also clear the capture log from the popup's Log screen at any time.</p>
+      <h2>6. Deleting your data</h2>
+      <p>
+        Uninstalling VocabFlix deletes everything it stored. You can also clear
+        the capture log from the popup's Log screen at any time.
+      </p>
 
-  <h2>7. Children</h2>
-  <p>VocabFlix is not directed at children under 13 and does not knowingly collect any information from them.</p>
+      <h2>7. Children</h2>
+      <p>
+        VocabFlix is not directed at children under 13 and does not knowingly
+        collect any information from them.
+      </p>
 
-  <h2>8. Changes to this policy</h2>
-  <p>If this policy changes, the updated version will be posted on this page with a new effective date. Changes that affect how data is handled will also be described in the extension's release notes.</p>
+      <h2>8. Changes to this policy</h2>
+      <p>
+        If this policy changes, the updated version will be posted on this page
+        with a new effective date. Changes that affect how data is handled will
+        also be described in the extension's release notes.
+      </p>
 
-  <h2>9. Contact</h2>
-  <p>Questions about this policy: <strong>REPLACE_WITH_CONTACT_EMAIL</strong></p>
-</main>
-<footer>VocabFlix is an independent project and is not affiliated with, endorsed by or sponsored by Netflix, Inc.</footer>
-</body>
+      <h2>9. Contact</h2>
+      <p>
+        Questions about this policy: <strong>jaywaghode37@gmail.com</strong>
+      </p>
+    </main>
+    <footer>
+      VocabFlix is an independent project and is not affiliated with, endorsed
+      by or sponsored by Netflix, Inc.
+    </footer>
+  </body>
 </html>
